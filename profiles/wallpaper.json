@@ -1,13 +1,20 @@
 {
   "presenter": "image",
   "store": "vs/wallpaper",
+  "noun": "wallpaper",
   "question": "Which do you like more?",
   "items": {
     "at": "images",
     "id": "file",
     "title": "title",
-    "fields": ["artist", "category"],
+    "fields": [
+      "artist",
+      "category"
+    ],
     "image": "file",
-    "links": ["{source}", "{file}"]
+    "links": [
+      "{source}",
+      "{file}"
+    ]
   }
 }
